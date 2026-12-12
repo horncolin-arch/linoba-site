@@ -3,7 +3,25 @@
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 <header class="site-nav"><div class="w"><a class="logo" href="index.html"><img src="assets/logo.svg" alt="" width="32" height="32">Linoba</a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><span class="bars" aria-hidden="true"></span>Menü</button><nav id="nav-menu" class="nav-menu" aria-label="Hauptnavigation"><ul><li><a href="index.html">Start</a></li><li><a href="index.html#produkte">Produkte</a></li><li><a href="kontakt.html">Kontakt</a></li></ul><ul class="nav-legal" aria-label="Rechtliches"><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="agb.html">AGB</a></li><li><a href="widerruf.html" aria-current="page">Widerruf</a></li></ul></nav></div></header>
 <main id="inhalt" class="w page"><h1>Widerrufsbelehrung</h1>
-<p>Stand: 2026-10-29</p>
+<p>Stand: 2026-12-12</p>
+
+<section id="vertrag-widerrufen" class="card" aria-labelledby="vw-t" style="margin:1.2rem 0;padding:1.2rem;border:2px solid var(--brand);border-radius:12px">
+<h2 id="vw-t">Vertrag online widerrufen</h2>
+<p><a class="btn" href="#widerruf-formular" id="btn-widerruf">Vertrag widerrufen</a></p>
+<p><strong>Frist:</strong> 14 Tage ab dem Tag des Vertragsabschlusses. Zur Wahrung der Frist reicht es, die Widerrufserklärung vor Ablauf der Frist abzusenden.</p>
+<p><strong>Adressat:</strong> Colin Horn · Linoba, Barbiser Straße 11, 37431 Bad Lauterberg, E-Mail <a href="mailto:webseitedirekt@mail.grokbot.com">webseitedirekt@mail.grokbot.com</a> – oder bei Käufen über Gumroad alternativ Gumroad als Vertragspartner für Kauf und Zahlung.</p>
+<p><strong>Kontakt:</strong> <a href="mailto:webseitedirekt@mail.grokbot.com">webseitedirekt@mail.grokbot.com</a> · Telefon 0176 31523982</p>
+<form id="widerruf-formular" aria-label="Widerrufsformular">
+<label for="w-name">Name</label><input id="w-name" name="name" autocomplete="name" required>
+<label for="w-mail">E-Mail</label><input id="w-mail" name="email" type="email" autocomplete="email" required>
+<label for="w-produkt">Produkt</label><select id="w-produkt" name="produkt"><option>Linoba Halt</option><option>Runway Solo</option><option>DealFlip</option><option>Anderes / mehrere</option></select>
+<label for="w-datum">Bestelldatum</label><input id="w-datum" name="bestelldatum" placeholder="TT.MM.JJJJ">
+<label for="w-nr">Bestellnummer</label><input id="w-nr" name="bestellnummer">
+<button class="btn" type="submit">Widerruf bestätigen</button>
+<p><small>Beim Absenden öffnet sich dein E-Mail-Programm mit einer fertigen Nachricht an webseitedirekt@mail.grokbot.com (Betreff „Widerruf“). Du kannst den Widerruf auch direkt per E-Mail oder Brief senden.</small></p>
+</form>
+</section>
+<script>(function(){var f=document.getElementById("widerruf-formular");if(!f)return;f.addEventListener("submit",function(e){e.preventDefault();var g=function(id){return document.getElementById(id).value.trim()};var body="Hiermit widerrufe ich den folgenden Vertrag:\n\nProdukt: "+g("w-produkt")+"\nBestelldatum: "+g("w-datum")+"\nBestellnummer: "+g("w-nr")+"\nName: "+g("w-name")+"\nE-Mail: "+g("w-mail")+"\n";window.location.href="mailto:webseitedirekt@mail.grokbot.com?subject="+encodeURIComponent("Widerruf")+"&body="+encodeURIComponent(body)})})()</script>
 
 <h2>Widerrufsrecht</h2>
 <p>Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.</p>
@@ -24,11 +42,12 @@
 <p>An Colin Horn, Barbiser Straße 11, 37431 Bad Lauterberg, E-Mail webseitedirekt@mail.grokbot.com:</p>
 <p>Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden digitalen Inhalte: ____________________<br>
 Bestellt am (*): ____________________<br>
+Bestellnummer: ____________________<br>
 Name des/der Verbraucher(s): ____________________<br>
 Anschrift des/der Verbraucher(s): ____________________<br>
 Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier): ____________________<br>
 Datum: ____________________</p>
 <p>(*) Unzutreffendes streichen.</p>
 </main>
-<footer class="site-footer"><div class="w"><div><strong>Linoba</strong> · Colin Horn (Kleingewerbe) · <a href="https://linoba-site.onrender.com">linoba-site.onrender.com</a><br><small>© 2026 Linoba · Alle Preise inkl. MwSt.</small></div><nav aria-label="Rechtliches und Kontakt"><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="agb.html">AGB</a></li><li><a href="widerruf.html">Widerruf</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></nav></div></footer>
+<footer class="site-footer"><div class="w"><div><strong>Linoba</strong> · Colin Horn (Kleingewerbe) · <a href="https://linoba-site.onrender.com">linoba-site.onrender.com</a><br><small>© 2026 Linoba · Alle Preise inkl. MwSt.</small></div><nav aria-label="Rechtliches und Kontakt"><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="agb.html">AGB</a></li><li><a href="widerruf.html">Widerruf</a></li><li><a href="widerruf.html#vertrag-widerrufen">Vertrag widerrufen</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></nav></div></footer>
 <script src="assets/nav.js"></script></body></html>
